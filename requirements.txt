@@ -1,0 +1,9 @@
+flask
+pandas
+openpyxl
+xlrd
+pdfplumber
+camelot-py[cv]; python_version >= "3.7"
+pdf2image
+pytesseract
+pillow
